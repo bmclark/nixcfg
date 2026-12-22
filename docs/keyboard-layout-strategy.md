@@ -53,8 +53,8 @@ These bindings exist on both hosts:
 | Lock screen | `Ctrl+L` | `Ctrl+L` |
 | Session menu | use macOS UI | `Ctrl+Escape` |
 | Region screenshot | use macOS Screenshot | `Ctrl+Shift+S` |
-| Screenshot + annotate | use macOS Screenshot / Preview | `Ctrl+Alt+S` |
-| OCR selected region | use macOS Live Text | `Ctrl+Alt+O` |
+| Screenshot + annotate | use macOS Screenshot / Preview | `Ctrl+A` |
+| OCR selected region | use macOS Live Text | `Ctrl+O` |
 | Clipboard history | use Raycast / app-native flows | `Ctrl+V` |
 
 ## Shared Workspace Layout

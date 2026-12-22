@@ -170,8 +170,8 @@ Hyprland owns desktop-specific extras on `maverick`.
 | `Alt+Tab` / `Alt+Shift+Tab` | Visual window switcher (hyprshell, like macOS AltTab) |
 | `Ctrl+Shift+S` | Area screenshot |
 | `Ctrl+Shift+Print` | Full screenshot |
-| `Ctrl+Alt+S` | Area screenshot and annotate in Swappy |
-| `Ctrl+Alt+O` | OCR selected screen region to clipboard |
+| `Ctrl+A` | Area screenshot and annotate in Swappy |
+| `Ctrl+O` | OCR selected screen region to clipboard |
 | `Ctrl+V` | Clipboard history picker |
 | `Ctrl+Shift+C` | Pick a screen color to the clipboard |
 
@@ -340,7 +340,7 @@ Use plain `just` when you want the current repository's own recipes.
 
 ### Pattern: quick OCR or document extraction (Linux only)
 
-1. Press `Ctrl+Alt+O` to OCR a selected screen region
+1. Press `Ctrl+O` to OCR a selected screen region
 2. Use `ocrimg file.png` for images or `ocrpdf file.pdf 2` for a PDF page
 3. Open PDFs in `zathura` when you want a keyboard-friendly viewer
 

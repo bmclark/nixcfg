@@ -261,8 +261,8 @@ in {
         -- Screenshots
         hl.bind(mainMod .. " + SHIFT + S",     hl.dsp.exec_cmd("bash -lc 'grim -g \"$(slurp)\" \"$HOME/Pictures/Screenshots/$(date +%Y-%m-%d-%H%M%S).png\"'"))
         hl.bind(mainMod .. " + SHIFT + Print", hl.dsp.exec_cmd("bash -lc 'grim \"$HOME/Pictures/Screenshots/$(date +%Y-%m-%d-%H%M%S).png\"'"))
-        hl.bind(mainMod .. " + ALT + S",       hl.dsp.exec_cmd("$HOME/.local/bin/screenshot-area-annotate"))
-        hl.bind(mainMod .. " + ALT + O",       hl.dsp.exec_cmd("$HOME/.local/bin/ocr-screenshot"))
+        hl.bind(mainMod .. " + A",             hl.dsp.exec_cmd("$HOME/.local/bin/screenshot-area-annotate"))
+        hl.bind(mainMod .. " + O",             hl.dsp.exec_cmd("$HOME/.local/bin/ocr-screenshot"))
         hl.bind(mainMod .. " + V",             hl.dsp.exec_cmd("$HOME/.local/bin/cliphist-wofi"))
         hl.bind(mainMod .. " + SHIFT + C",     hl.dsp.exec_cmd("hyprpicker -a"))
 

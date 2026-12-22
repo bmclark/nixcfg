@@ -67,8 +67,8 @@ These are the extra bindings provided on `maverick`:
 | `Alt+F4` | Close active window |
 | `Ctrl+Shift+S` | Area screenshot |
 | `Ctrl+Shift+Print` | Full screenshot |
-| `Ctrl+Alt+S` | Area screenshot and annotate in Swappy |
-| `Ctrl+Alt+O` | OCR selected screen region to clipboard |
+| `Ctrl+A` | Area screenshot and annotate in Swappy |
+| `Ctrl+O` | OCR selected screen region to clipboard |
 | `Ctrl+V` | Clipboard history picker |
 | `Ctrl+Shift+C` | Pick a screen color to the clipboard |
 | `Ctrl+Shift+E` | Emoji picker (copies selection to clipboard) |
@@ -312,7 +312,7 @@ Removable media is automounted by `udiskie`, so mounted drives should show up in
 ### OCR and document helpers
 
 `maverick` includes a lightweight OCR workflow:
-- `ocrshot` or `Ctrl+Alt+O` grabs a screen region, OCRs it, and copies the text
+- `ocrshot` or `Ctrl+O` grabs a screen region, OCRs it, and copies the text
 - `ocrimg <file>` OCRs an image and copies the text
 - `ocrpdf <file> [page]` OCRs a PDF page and copies the text
 - `zathura <file.pdf>` opens PDFs in a keyboard-friendly viewer

@@ -63,8 +63,8 @@ Hyprland follows the shared keyboard strategy: logical `Ctrl` lives on `CapsLock
 |----------|--------|
 | Ctrl+Shift+S | Region screenshot (grim + slurp) |
 | Ctrl+Shift+Print | Fullscreen screenshot |
-| Ctrl+Alt+S | Region screenshot with annotation in Swappy |
-| Ctrl+Alt+O | OCR selected region to clipboard |
+| Ctrl+A | Region screenshot with annotation in Swappy |
+| Ctrl+O | OCR selected region to clipboard |
 | Ctrl+V | Open clipboard history picker |
 | Ctrl+Shift+C | Pick a screen color to the clipboard |
 
